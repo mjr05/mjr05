@@ -1,4 +1,4 @@
-<p><img alt="Maurits Raudasch. Software, data and apps." src="assets/hero.svg" width="100%"></p>
+<p><img alt="Maurits. Software, data and apps." src="assets/hero.svg" width="100%"></p>
 
 I build web platforms, iOS and desktop apps, and tools around data and AI. Usually end to end, from the database schema to the interface and deployment.
 
